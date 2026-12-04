@@ -6,11 +6,6 @@ persist.vendor.audio.voicecall.speaker.stereo=false
 persist.vendor.camera.physical.num=3
 
 # Display
-debug.sf.frame_rate_multiple_threshold=120
-debug.sf.high_speed_scroll_factor=0
-ro.surface_flinger.has_wide_color_display=false
-ro.surface_flinger.set_idle_timer_ms=500
-ro.surface_flinger.uclamp.min=512
 ro.vendor.display.sensortype=2
 ro.vendor.display.svi=1
 vendor.display.svi.config=1
@@ -24,3 +19,10 @@ persist.vendor.nfc.config_file_name=libnfc-SN220-UICC.conf
 
 # Radio
 ro.vendor.radio.imei.sv=1
+
+# Surfaceflinger
+debug.sf.frame_rate_multiple_threshold=120
+ro.surface_flinger.has_wide_color_display=false
+ro.surface_flinger.max_frame_buffer_acquired_buffers=4
+ro.surface_flinger.set_idle_timer_ms=500
+ro.surface_flinger.set_touch_timer_ms=1000
