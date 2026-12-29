@@ -191,12 +191,6 @@ vendor/lib64/com.qti.feature2.swmf.so
 # Camera - flash
 vendor/lib64/camera/com.qti.flash.aw36518.so
 
-# Camera - Motorola
-vendor/bin/hw/motorola.hardware.camera.desktop@2.0-service
-vendor/etc/init/motorola.hardware.camera.desktop@2.0-service.rc
-vendor/lib64/motorola.hardware.camera.desktop@1.0.so
-vendor/lib64/motorola.hardware.camera.desktop@2.0.so
-
 # Camera - sensor
 vendor/lib64/camera/com.qti.sensor.mot_s5k4h7.so
 vendor/lib64/camera/com.qti.sensor.mot_s5kjns.so
